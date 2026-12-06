@@ -1,2 +1,2 @@
-const name="saikumar"
-console.log(name);
+const name1="saikumar"
+console.log(name1);
